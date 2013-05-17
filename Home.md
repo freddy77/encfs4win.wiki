@@ -4,6 +4,8 @@ This is an experimental project of porting [encfs](http://www.arg0.net/encfs) to
 
 [Here](http://gitorious.org/encfs4win) you can find the Gitorious project.
 
+[Here](https://github.com/freddy77/encfs4win) you can find the new GitHub project. Please report issues here.
+
 Currently based on
 * encfs 1.7.4
 * [openssl](http://www.openssl.org) 1.0.0e
