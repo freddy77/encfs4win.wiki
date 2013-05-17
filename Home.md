@@ -9,7 +9,7 @@ This is an experimental project of porting [encfs](http://www.arg0.net/encfs) to
 Currently based on
 * encfs 1.7.4
 * [openssl](http://www.openssl.org) 1.0.0e
-* Boost library 1.46.0
+* [Boost library](http://www.boost.org/) 1.46.0
 * RLog 1.4
 * [fuse4win](http://hg.sharesource.org/fuse4win)
 * [Dokan library](http://dokan-dev.net/en/) 0.6. USE ONLY 0.6 version!
