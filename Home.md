@@ -12,7 +12,7 @@ Currently based on
 * [fuse4win](http://hg.sharesource.org/fuse4win)
 * [Dokan library](http://dokan-dev.net/en/) 0.6. USE ONLY 0.6 version!
 
-The project is cross compiled with MingW or Visual C++. There is a ReadMe_Windows.txt file with information on how to compile with Visual C++.
+The project is cross compiled with MingW or Visual C++. There is a [ReadMe_Windows.txt](https://github.com/freddy77/encfs4win/blob/master/ReadMe_Windows.txt) file with information on how to compile with Visual C++.
 
 I use it mostly with [Dropbox](http://www.dropbox.com/).
 
