@@ -1,0 +1,1 @@
+Welcome to the encfs4win wiki!
