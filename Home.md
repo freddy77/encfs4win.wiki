@@ -35,6 +35,11 @@ Using GUI instead of command line
 You can also use Ronald Moegel batch included.
 Some people asked if is possible to change label of drive. This is actually possible using the volname FUSE option, specifying something like `encfs <crypt_dir> <plain_dir> -- -o volname=<label>`
 
+
+## Debugging
+
+Actually debugging is available only from command line. You can enable debugging passing the option `debug`, something like `encfs <crypt_dir> <plain_dir> -- -o debug`. Is better to redirect error stream to a file or prepare to see a lot of messages.
+
 ## Limits and TODO
 
 * symbolic links are not supported
