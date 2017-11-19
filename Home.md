@@ -55,4 +55,6 @@ Ronald Moegel for testing and hints.
 
 ## Links
 
+/|\ EncFSPlus is an effin malware, try to d/load from that site -you can't- does not pass google's virus scan
+
 [EncFsPlus](https://docs.google.com/folder/d/0B1bZKx3uhkruYmVadXBSNUZNS2c/edit?usp=sharing) Ruszlan (the author) ask me to post the link to its alternate GUI version. I don't know him and I didn't checked the code in any way (currently I even didn't run it) but if you want to try feel free. It's written in AutoHotKey. See the readme.
